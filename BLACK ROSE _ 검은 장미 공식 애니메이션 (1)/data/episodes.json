@@ -1,0 +1,32 @@
+[
+ {
+  "no": 1,
+  "code": "BLACK ROSE EPISODE 01",
+  "title": "검은 장미의 탄생",
+  "subtitle": "The Awakening of Black Rose",
+  "synopsis": "장미 정원에서 한 장의 검은 꽃잎이 내려앉으며 이야기가 시작된다.",
+  "runtime": "약 10분 (목표)",
+  "status": "production",
+  "release": null,
+  "access": "free",
+  "thumb": "assets/scene06.jpg",
+  "video": {
+   "type": "none"
+  },
+  "videoExamples": {
+   "file": {
+    "type": "file",
+    "src": "assets/episode01.mp4"
+   },
+   "youtube": {
+    "type": "youtube",
+    "url": "https://www.youtube.com/watch?v=VIDEO_ID"
+   }
+  },
+  "teasers": [
+   "scene01",
+   "scene02"
+  ],
+  "videoHowTo": "본편 mp4 업로드가 끝나면 video를 {\"type\":\"file\",\"src\":\"assets/episode01.mp4\"}로 바꾸고 status를 live로 바꿉니다. status가 live가 아니면 영상이 연결되어 있어도 재생하지 않습니다."
+ }
+]
