@@ -1,0 +1,130 @@
+{
+ "categories": [
+  [
+   "official",
+   "공식 애니메이션"
+  ],
+  [
+   "teaser",
+   "티저"
+  ],
+  [
+   "trailer",
+   "예고편"
+  ],
+  [
+   "character",
+   "캐릭터 영상"
+  ],
+  [
+   "making",
+   "제작 과정"
+  ],
+  [
+   "promo",
+   "홍보 영상"
+  ]
+ ],
+ "note": "아래 영상은 작품 일러스트에 움직임 효과를 입힌 모션 일러스트입니다. 정식 애니메이션 본편이 아닙니다.",
+ "items": [
+  {
+   "id": "scene01",
+   "title": "네 왕국의 전경",
+   "cat": "teaser",
+   "desc": "제1화 티저 콘텐츠. 본편이 아닙니다.",
+   "src": "assets/scene01.mp4",
+   "poster": "assets/scene01.jpg",
+   "vertical": false
+  },
+  {
+   "id": "scene02",
+   "title": "BLACK ROSE의 등장",
+   "cat": "teaser",
+   "desc": "제1화 티저 콘텐츠. 본편이 아닙니다.",
+   "src": "assets/scene02.mp4",
+   "poster": "assets/scene02.jpg",
+   "vertical": false
+  },
+  {
+   "id": "scene03",
+   "title": "검은 꽃잎",
+   "cat": "promo",
+   "desc": "검은 장미 꽃잎이 내려옵니다.",
+   "src": "assets/scene03.mp4",
+   "poster": "assets/scene03.jpg",
+   "vertical": false
+  },
+  {
+   "id": "scene04",
+   "title": "검은 장미 문양",
+   "cat": "promo",
+   "desc": "손에 떠오르는 검은 장미 문양.",
+   "src": "assets/scene04.mp4",
+   "poster": "assets/scene04.jpg",
+   "vertical": false
+  },
+  {
+   "id": "scene05",
+   "title": "레온의 등장",
+   "cat": "character",
+   "desc": "왕자 레온.",
+   "src": "assets/scene05.mp4",
+   "poster": "assets/scene05.jpg",
+   "vertical": false
+  },
+  {
+   "id": "scene06",
+   "title": "마법의 각성",
+   "cat": "promo",
+   "desc": "검은 장미 마법이 깨어납니다.",
+   "src": "assets/scene06.mp4",
+   "poster": "assets/scene06.jpg",
+   "vertical": false
+  },
+  {
+   "id": "scene07",
+   "title": "루시안의 등장",
+   "cat": "character",
+   "desc": "어둠의 마법사 루시안.",
+   "src": "assets/scene07.mp4",
+   "poster": "assets/scene07.jpg",
+   "vertical": false
+  },
+  {
+   "id": "scene08",
+   "title": "2화 예고",
+   "cat": "trailer",
+   "desc": "에메랄드빛 숲의 입구.",
+   "src": "assets/scene08.mp4",
+   "poster": "assets/scene08.jpg",
+   "vertical": false
+  },
+  {
+   "id": "short_spring",
+   "title": "봄 쇼츠",
+   "cat": "promo",
+   "desc": "세로형 12초 쇼츠.",
+   "src": "assets/short_spring.mp4",
+   "poster": "assets/short_spring.jpg",
+   "vertical": true
+  },
+  {
+   "id": "short_autumn",
+   "title": "가을 쇼츠",
+   "cat": "promo",
+   "desc": "세로형 12초 쇼츠.",
+   "src": "assets/short_autumn.mp4",
+   "poster": "assets/short_autumn.jpg",
+   "vertical": true
+  },
+  {
+   "id": "short_winter",
+   "title": "겨울 쇼츠",
+   "cat": "promo",
+   "desc": "세로형 12초 쇼츠.",
+   "src": "assets/short_winter.mp4",
+   "poster": "assets/short_winter.jpg",
+   "vertical": true
+  }
+ ]
+}

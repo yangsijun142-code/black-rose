@@ -1,0 +1,131 @@
+{
+ "rules": [
+  "상업적 이용은 약관 확인일과 약관 주소가 모두 기록되어야 \"허용 확인\"으로 표시합니다.",
+  "확인되지 않은 항목은 모두 \"미확인\"으로 표시하며, 허용된 것으로 간주하지 않습니다.",
+  "서비스의 약관과 요금제는 바뀔 수 있으므로 판매나 유료 공개 전에 다시 확인합니다."
+ ],
+ "ai": [
+  {
+   "item": "장면 일러스트 8장 (SCENE 01–08 원본)",
+   "kind": "이미지",
+   "service": "미기록",
+   "model": "미기록",
+   "commercial": "unverified",
+   "checkedDate": "",
+   "termsUrl": "",
+   "note": "영상의 원본이 된 이미지"
+  },
+  {
+   "item": "BLACK ROSE 단독 일러스트 (홈, 소개 화면)",
+   "kind": "이미지",
+   "service": "미기록",
+   "model": "미기록",
+   "commercial": "unverified",
+   "checkedDate": "",
+   "termsUrl": "",
+   "note": ""
+  },
+  {
+   "item": "인물 카드 이미지 (BLACK ROSE, 레온, 루시안)",
+   "kind": "이미지",
+   "service": "미기록",
+   "model": "미기록",
+   "commercial": "unverified",
+   "checkedDate": "",
+   "termsUrl": "",
+   "note": "키 비주얼과 장면 이미지에서 잘라 사용"
+  },
+  {
+   "item": "왕국 카드 이미지 4장",
+   "kind": "이미지",
+   "service": "미기록",
+   "model": "미기록",
+   "commercial": "unverified",
+   "checkedDate": "",
+   "termsUrl": "",
+   "note": "SCENE 01 이미지에서 잘라 사용"
+  },
+  {
+   "item": "장면 영상 8편 (SCENE 01–08)",
+   "kind": "영상",
+   "service": "AI 영상 생성 서비스 사용 없음. 이미지에 자체 스크립트(OpenCV, FFmpeg)로 움직임 합성",
+   "model": "해당 없음",
+   "commercial": "unverified",
+   "checkedDate": "",
+   "termsUrl": "",
+   "note": "원본 이미지의 생성 서비스와 약관이 확인되기 전까지 미확인"
+  },
+  {
+   "item": "계절 쇼츠 3편 (봄, 가을, 겨울)",
+   "kind": "영상",
+   "service": "AI 영상 생성 서비스 사용 없음. 이미지에 자체 스크립트로 움직임 합성",
+   "model": "해당 없음",
+   "commercial": "unverified",
+   "checkedDate": "",
+   "termsUrl": "",
+   "note": "원본 이미지의 생성 서비스와 약관이 확인되기 전까지 미확인"
+  },
+  {
+   "item": "제1화 본편 영상 (제작 진행 중)",
+   "kind": "영상",
+   "service": "미정",
+   "model": "미정",
+   "commercial": "unverified",
+   "checkedDate": "",
+   "termsUrl": "",
+   "note": "제작에 쓰는 서비스가 정해지면 기록"
+  }
+ ],
+ "music": [
+  {
+   "item": "봄·가을·겨울 쇼츠 배경음",
+   "kind": "임시 효과음",
+   "source": "코드로 직접 합성한 단순한 음",
+   "license": "제3자 음원 미사용",
+   "commercial": "unverified",
+   "status": "임시 사용 중. 정식 OST 아님"
+  },
+  {
+   "item": "정식 OST (오프닝, 엔딩, 배경음악, 캐릭터 테마곡)",
+   "kind": "정식 OST",
+   "source": "추후 별도 제작 예정",
+   "license": "제작 전",
+   "commercial": "unverified",
+   "status": "추후 별도 제작 예정"
+  }
+ ],
+ "other": [
+  {
+   "item": "웹 폰트 Cinzel",
+   "kind": "폰트",
+   "source": "Google Fonts",
+   "license": "SIL Open Font License 1.1 (Google Fonts 표기 기준)",
+   "commercial": "unverified",
+   "status": "원문 확인 필요"
+  },
+  {
+   "item": "웹 폰트 Nanum Myeongjo",
+   "kind": "폰트",
+   "source": "Google Fonts",
+   "license": "SIL Open Font License 1.1 (Google Fonts 표기 기준)",
+   "commercial": "unverified",
+   "status": "원문 확인 필요"
+  },
+  {
+   "item": "웹 폰트 Noto Sans KR",
+   "kind": "폰트",
+   "source": "Google Fonts",
+   "license": "SIL Open Font License 1.1 (Google Fonts 표기 기준)",
+   "commercial": "unverified",
+   "status": "원문 확인 필요"
+  },
+  {
+   "item": "BLACK ROSE 로고 (SVG)",
+   "kind": "디자인",
+   "source": "사이트 제작 중 새로 그린 벡터",
+   "license": "BLACK ROSE 브랜드 소유자 귀속",
+   "commercial": "unverified",
+   "status": "상표 등록 여부 별도 확인"
+  }
+ ]
+}

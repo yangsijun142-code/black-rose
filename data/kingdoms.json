@@ -1,0 +1,50 @@
+[
+ {
+  "id": "light",
+  "name": "빛의 왕국",
+  "en": "KINGDOM OF LIGHT",
+  "img": "assets/k_light.jpg",
+  "alt": "황금빛 노을 속에 솟은 빛의 왕국의 궁전",
+  "tags": [
+   "황금빛 궁전",
+   "빛의 마법",
+   "화려하고 웅장한 건축물"
+  ]
+ },
+ {
+  "id": "dark",
+  "name": "어둠의 왕국",
+  "en": "KINGDOM OF DARKNESS",
+  "img": "assets/k_dark.jpg",
+  "alt": "보라색 달빛 아래 어둠의 왕국의 고딕 성",
+  "tags": [
+   "신비로운 어둠",
+   "보랏빛 마법",
+   "고딕 판타지 성"
+  ]
+ },
+ {
+  "id": "forest",
+  "name": "숲의 왕국",
+  "en": "KINGDOM OF THE FOREST",
+  "img": "assets/k_forest.jpg",
+  "alt": "폭포와 숲에 둘러싸인 숲의 왕국",
+  "tags": [
+   "거대한 마법의 숲",
+   "신비로운 자연",
+   "빛나는 식물과 정령의 분위기"
+  ]
+ },
+ {
+  "id": "dragon",
+  "name": "용의 왕국",
+  "en": "KINGDOM OF DRAGONS",
+  "img": "assets/k_dragon.jpg",
+  "alt": "붉은 하늘 아래 용암이 흐르는 용의 왕국",
+  "tags": [
+   "불꽃과 용의 전설",
+   "붉은색과 화염",
+   "웅장한 판타지 풍경"
+  ]
+ }
+]

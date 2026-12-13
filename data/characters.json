@@ -1,0 +1,86 @@
+[
+ {
+  "id": "black-rose",
+  "name": "BLACK ROSE",
+  "role": "주인공",
+  "revealed": true,
+  "img": "assets/char_princess.jpg",
+  "alt": "긴 분홍색 웨이브 머리와 분홍색 눈동자를 가진 주인공 BLACK ROSE",
+  "facts": [
+   [
+    "머리",
+    "긴 분홍색 웨이브"
+   ],
+   [
+    "눈동자",
+    "분홍색"
+   ],
+   [
+    "분위기",
+    "신비롭고 우아함"
+   ],
+   [
+    "스타일",
+    "판타지 애니메이션"
+   ]
+  ]
+ },
+ {
+  "id": "leon",
+  "name": "레온",
+  "role": "왕자",
+  "revealed": true,
+  "img": "assets/char_leon.jpg",
+  "alt": "흰색, 파란색, 금색 갑옷을 입은 금발의 레온",
+  "facts": [
+   [
+    "머리",
+    "금발"
+   ],
+   [
+    "눈동자",
+    "푸른색"
+   ],
+   [
+    "복식",
+    "흰색·푸른색·금색 갑옷, 망토"
+   ]
+  ]
+ },
+ {
+  "id": "lucian",
+  "name": "루시안",
+  "role": "어둠의 마법사",
+  "revealed": true,
+  "img": "assets/char_lucian.jpg",
+  "alt": "은발에 보랏빛 눈을 가진 어둠의 마법사 루시안",
+  "facts": [
+   [
+    "머리",
+    "은발"
+   ],
+   [
+    "눈동자",
+    "보랏빛"
+   ],
+   [
+    "분위기",
+    "달빛 아래의 고성"
+   ]
+  ]
+ },
+ {
+  "id": "hidden-1",
+  "name": "???",
+  "role": "이름과 역할 미정",
+  "revealed": true,
+  "facts": []
+ },
+ {
+  "id": "hidden-2",
+  "name": "???",
+  "role": "공개",
+  "revealed": true,
+  "facts": []
+ }
+]
